@@ -13,7 +13,7 @@
 - [Line `<line>`](#line)
 - Polyline `<polyline>`
 - Polygon `<polygon>`
-- Path `<path>`
+- [Path `<path>`](#path)
 
 ## Rectangle
 

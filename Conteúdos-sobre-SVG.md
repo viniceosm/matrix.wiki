@@ -104,7 +104,7 @@
 - A = elliptical Arc
 - Z = closepath
 
-### Exemplo 1 (triangulo)
+### Exemplo 1 (triângulo)
 
 ```HTML
 <svg height="210" width="400">

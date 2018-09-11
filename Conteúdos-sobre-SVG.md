@@ -8,7 +8,7 @@
 ## Formas SVG
 
 - [Rectangle `<rect>`](#rectangle)
-- Circle `<circle>`
+- [Circle `<circle>`](#circle)
 - Ellipse `<ellipse>`
 - Line `<line>`
 - Polyline `<polyline>`
@@ -17,7 +17,7 @@
 
 ## Rectangle
 
-|Tag|Descrição 
+|Tag atributo|Descrição 
 |-|-
 |`width`| Define largura.
 |`height`| Define altura.
@@ -42,3 +42,18 @@
 </svg>
 ```
 
+## Circle
+
+|Tag atributo|Descrição 
+|-|-
+|`cx`| Define coordenada no eixo x.
+|`cy`| Define coordenada no eixo y.
+|`r`| Define o raio do elemento.
+
+### Exemplo 1
+
+```HTML
+<svg width="400" height="110">
+  <circle cx="50" cy="50" r="50"/>
+</svg>
+```

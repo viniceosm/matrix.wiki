@@ -90,3 +90,16 @@
   <line x1="0" y1="80" x2="100" y2="20" stroke="black" />
 </svg>
 ```
+
+## Path
+
+- M = moveto
+- L = lineto
+- H = horizontal lineto
+- V = vertical lineto
+- C = curveto
+- S = smooth curveto
+- Q = quadratic Bézier curve
+- T = smooth quadratic Bézier curveto
+- A = elliptical Arc
+- Z = closepath

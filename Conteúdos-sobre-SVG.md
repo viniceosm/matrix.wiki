@@ -9,7 +9,7 @@
 
 - [Rectangle `<rect>`](#rectangle)
 - [Circle `<circle>`](#circle)
-- Ellipse `<ellipse>`
+- [Ellipse `<ellipse>`](#ellipse)
 - Line `<line>`
 - Polyline `<polyline>`
 - Polygon `<polygon>`
@@ -38,7 +38,7 @@
 
 ```HTML
 <svg width="400" height="110">
-  <rect width="300" height="100" x="50" y="20" rx="20" ry="20" style="fill:rgb(0,0,255);stroke-width:3;stroke:rgb(0,0,0)" />
+  <rect width="300" height="100" x="50" y="20" style="fill:rgb(0,0,255);stroke-width:3;stroke:rgb(0,0,0)" />
 </svg>
 ```
 
@@ -54,6 +54,23 @@
 
 ```HTML
 <svg width="400" height="110">
-  <circle cx="50" cy="50" r="50"/>
+  <circle cx="50" cy="50" r="50" />
+</svg>
+```
+
+## Ellipse
+
+|Tag atributo|Descrição 
+|-|-
+|`cx`| Define coordenada no eixo x.
+|`cy`| Define coordenada no eixo y.
+|`rx`| Define um raio no eixo x. Para deixar borda arredondada
+|`ry`| Define um raio no eixo y. Para deixar borda arredondada
+
+### Exemplo 1
+
+```HTML
+<svg width="400" height="110">
+  <ellipse cx="100" cy="50" rx="100" ry="50" />
 </svg>
 ```

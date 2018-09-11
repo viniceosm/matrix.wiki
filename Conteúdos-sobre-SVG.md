@@ -7,7 +7,7 @@
 
 ## Formas SVG
 
-- Rectangle `<rect>`
+- [Rectangle `<rect>`](#rectangle)
 - Circle `<circle>`
 - Ellipse `<ellipse>`
 - Line `<line>`
